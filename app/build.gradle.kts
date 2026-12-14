@@ -14,7 +14,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.sensoriall"
-        minSdk = 27
+        minSdk = 29
         // targetSdk indica a versão do Android cujas regras de comportamento o app declara seguir.
         targetSdk = 36
         versionCode = 1

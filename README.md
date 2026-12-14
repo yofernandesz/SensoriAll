@@ -24,7 +24,7 @@ O SensoriAll é um aplicativo Android acadêmico que usa os sensores do aparelho
 
 1. Clone este repositório e abra a pasta no Android Studio.
 2. Instale a plataforma Android SDK 36.1 no SDK Manager e sincronize o Gradle. O projeto usa Kotlin com o suporte integrado do Android Gradle Plugin 9.2.1, Gradle 9.4.1 e JDK 21 para o daemon.
-3. Execute a configuração `app` em um aparelho ou emulador com Android 8.1 (API 27) ou superior. A disponibilidade das leituras depende dos sensores do dispositivo.
+3. Execute a configuração `app` em um aparelho ou emulador com Android 10 (API 29) ou superior. A disponibilidade das leituras depende dos sensores do dispositivo.
 4. Em **Proteção**, use **Testar alerta local** para experimentar o alarme sem criar um registro de queda na API.
 
 ## API e privacidade

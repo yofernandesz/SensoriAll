@@ -1,0 +1,14 @@
+<resources>
+    <style name="Base.Theme.SensoriAll" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#A888FF</item>
+        <item name="colorOnPrimary">#100B1B</item>
+        <item name="colorSecondary">#A888FF</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#0C0B10</item>
+        <item name="android:navigationBarColor">#0C0B10</item>
+        <item name="android:statusBarColor">#0C0B10</item>
+    </style>
+    <style name="Theme.SensoriAll" parent="Base.Theme.SensoriAll" />
+</resources>
